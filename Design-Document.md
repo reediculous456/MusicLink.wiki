@@ -19,9 +19,9 @@ Have you ever tried to share music with a friend but they didn’t use the same 
 
 ## Requirements
 
-* [Requirement 1: Search for Songs](Requirement1.md)
-* [Requirement 2: Save Songs to Playlist](Requirement2.md)
-* [Requirement 3: Share Playlists with Others](Requirement3.md)
+* [Requirement 1: Search for Songs](Requirement1)
+* [Requirement 2: Save Songs to Playlist](Requirement2)
+* [Requirement 3: Share Playlists with Others](Requirement3)
 
 ## Class Diagram
 
@@ -30,7 +30,7 @@ Have you ever tried to share music with a friend but they didn’t use the same 
 
 ### Class Diagram Description
 
-[Link to Class Diagram Description](uml-description.md)
+[Link to Class Diagram Description](uml-description)
 
 ## Scrum Roles
 * **DevOps/Product Owner:** Wes Reed
