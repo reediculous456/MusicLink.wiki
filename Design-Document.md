@@ -15,22 +15,22 @@ Have you ever tried to share music with a friend but they didn’t use the same 
 
 [Link to Storyboard](https://projects.invisionapp.com/prototype/Playlist-prototype-ckaonh87i00cgwb01v2le0xwo)
 
-<img src="docs/assets/storyboard.png" width="400" alt="Storyboard Screenshot">
+<img src="assets/storyboard.png" width="400" alt="Storyboard Screenshot">
 
 ## Requirements
 
-* [Requirement 1: Search for Songs](docs/requirements/Requirement1.md)
-* [Requirement 2: Save Songs to Playlist](docs/requirements/Requirement2.md)
-* [Requirement 3: Share Playlists with Others](docs/requirements/Requirement3.md)
+* [Requirement 1: Search for Songs](Requirement1.md)
+* [Requirement 2: Save Songs to Playlist](Requirement2.md)
+* [Requirement 3: Share Playlists with Others](Requirement3.md)
 
 ## Class Diagram
 
-![Class Diagram](docs/assets/musiclink-uml.png)
-[Download the Diagram File](docs/assets/musiclink-uml.drawio) (open with [draw.io](https://draw.io))
+![Class Diagram](assets/musiclink-uml.png)
+[Download the Diagram File](assets/musiclink-uml.drawio) (open with [draw.io](https://draw.io))
 
 ### Class Diagram Description
 
-[Link to Class Diagram Description](docs/uml-description.md)
+[Link to Class Diagram Description](uml-description.md)
 
 ## Scrum Roles
 * **DevOps/Product Owner:** Wes Reed
